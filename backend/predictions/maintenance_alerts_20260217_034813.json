@@ -1,0 +1,1538 @@
+[
+    {
+        "timestamp": "2025-11-28 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.77707862854004,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.78) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-11-28 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.922971725463867,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-11-28 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.85602378845215,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.86) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-11-29 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.72130012512207,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.72) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-11-29 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.797609329223633,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.80) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-11-29 08:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.811420440673828,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.81) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-04 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.771474838256836,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.77) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-04 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.755815505981445,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.76) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-05 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.79583168029785,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.80) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-05 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.9204044342041,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-05 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.877347946166992,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.88) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-05 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.738176345825195,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.74) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-06 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.820486068725586,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.82) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-06 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.813512802124023,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.81) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-11 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.828075408935547,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.83) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-11 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.877574920654297,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.88) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-11 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.76451301574707,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.76) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-12 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.785795211791992,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.79) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-12 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.901126861572266,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.90) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-12 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.947813034057617,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.95) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-12 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.859817504882812,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.86) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-13 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.88321876525879,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.88) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-13 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.919401168823242,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-19 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.779659271240234,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.78) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-19 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.948562622070312,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.95) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-19 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.90239906311035,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.90) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-19 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.80781364440918,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.81) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-20 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.83405303955078,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.83) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-20 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.925621032714844,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.93) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-20 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.71598243713379,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.72) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-25 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.741167068481445,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.74) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-25 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.851572036743164,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.85) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-25 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.80707359313965,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.81) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-26 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.736223220825195,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.74) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-26 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.901063919067383,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.90) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-26 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.849374771118164,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.85) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-27 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.886491775512695,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.89) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-27 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.892154693603516,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.89) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-12-27 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.728090286254883,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.73) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-01 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.843109130859375,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.84) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-01 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.879728317260742,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.88) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-01 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.773340225219727,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.77) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-02 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.759469985961914,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.76) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-02 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.962223052978516,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.96) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-02 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.95075798034668,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.95) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-02 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.831520080566406,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.83) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-03 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.898025512695312,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.90) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-03 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.896621704101562,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.90) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-08 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.81522560119629,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.82) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-09 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.96608543395996,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.97) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-09 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.966642379760742,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.97) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-09 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.913286209106445,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.91) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-09 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.719194412231445,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.72) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-10 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.798192977905273,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.80) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-10 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.93743896484375,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.94) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-10 07:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.7474422454834,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.75) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-15 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.74372673034668,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.74) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-15 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.905929565429688,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.91) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-15 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.8034610748291,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.80) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-16 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.747020721435547,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.75) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-16 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.88554573059082,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.89) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-16 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.943798065185547,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.94) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-16 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.92449378967285,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-17 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.91081428527832,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.91) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-17 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.9012393951416,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.90) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-17 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.745588302612305,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.75) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-22 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.74077796936035,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.74) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-22 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.732389450073242,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.73) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-23 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.948806762695312,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.95) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-23 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 26.047035217285156,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (26.05) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-23 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.9904842376709,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.99) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-23 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.79730224609375,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.80) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-24 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.820003509521484,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.82) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-24 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.742830276489258,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.74) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-29 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.71637535095215,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.72) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-29 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.748306274414062,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.75) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-30 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.8243350982666,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.82) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-30 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.922395706176758,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-30 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.888105392456055,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.89) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-31 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.78840446472168,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.79) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-01-31 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.822433471679688,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.82) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-05 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.786300659179688,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.79) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-05 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.78348731994629,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.78) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-06 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.832901000976562,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.83) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-06 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.99436378479004,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.99) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-06 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.996395111083984,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (26.00) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-06 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.954208374023438,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.95) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-07 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.80295753479004,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.80) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-12 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.78780746459961,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.79) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-12 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.806827545166016,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.81) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-12 06:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.751829147338867,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.75) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-13 03:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.71912956237793,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.72) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-13 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.991933822631836,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.99) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-13 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.915311813354492,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-14 04:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.92461395263672,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.92) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2026-02-14 05:00:00",
+        "type": "HIGH_VALUE",
+        "severity": "MEDIUM",
+        "predicted_value": 25.928251266479492,
+        "threshold": 25.71569938659668,
+        "message": "Predicted value (25.93) exceeds threshold (25.72)"
+    },
+    {
+        "timestamp": "2025-11-27 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0622196197509766,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.06"
+    },
+    {
+        "timestamp": "2025-11-28 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.073598861694336,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.07"
+    },
+    {
+        "timestamp": "2025-11-29 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1286792755126953,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.13"
+    },
+    {
+        "timestamp": "2025-11-29 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1895980834960938,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.19"
+    },
+    {
+        "timestamp": "2025-11-30 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0426158905029297,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2025-12-01 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0212535858154297,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2025-12-01 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.081319808959961,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.08"
+    },
+    {
+        "timestamp": "2025-12-02 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1422691345214844,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.14"
+    },
+    {
+        "timestamp": "2025-12-02 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0391998291015625,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2025-12-02 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.4479084014892578,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.45"
+    },
+    {
+        "timestamp": "2025-12-03 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 2.284513473510742,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 2.28"
+    },
+    {
+        "timestamp": "2025-12-03 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.12579345703125,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.13"
+    },
+    {
+        "timestamp": "2025-12-06 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1456890106201172,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.15"
+    },
+    {
+        "timestamp": "2025-12-08 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 2.2427635192871094,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 2.24"
+    },
+    {
+        "timestamp": "2025-12-08 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.165658950805664,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.17"
+    },
+    {
+        "timestamp": "2025-12-09 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1603374481201172,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.16"
+    },
+    {
+        "timestamp": "2025-12-10 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.3575363159179688,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.36"
+    },
+    {
+        "timestamp": "2025-12-11 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1965675354003906,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.20"
+    },
+    {
+        "timestamp": "2025-12-13 10:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 2.023630142211914,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 2.02"
+    },
+    {
+        "timestamp": "2025-12-13 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1611061096191406,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.16"
+    },
+    {
+        "timestamp": "2025-12-14 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2202835083007812,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.22"
+    },
+    {
+        "timestamp": "2025-12-15 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1624679565429688,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.16"
+    },
+    {
+        "timestamp": "2025-12-16 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1134567260742188,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.11"
+    },
+    {
+        "timestamp": "2025-12-17 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.119955062866211,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.12"
+    },
+    {
+        "timestamp": "2025-12-17 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2045650482177734,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.20"
+    },
+    {
+        "timestamp": "2025-12-17 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2566299438476562,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.26"
+    },
+    {
+        "timestamp": "2025-12-18 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.3673725128173828,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.37"
+    },
+    {
+        "timestamp": "2025-12-19 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0282478332519531,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.03"
+    },
+    {
+        "timestamp": "2025-12-20 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0667915344238281,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.07"
+    },
+    {
+        "timestamp": "2025-12-22 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1897811889648438,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.19"
+    },
+    {
+        "timestamp": "2025-12-23 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0506839752197266,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.05"
+    },
+    {
+        "timestamp": "2025-12-24 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.5193672180175781,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.52"
+    },
+    {
+        "timestamp": "2025-12-26 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0299797058105469,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.03"
+    },
+    {
+        "timestamp": "2025-12-28 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0920028686523438,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.09"
+    },
+    {
+        "timestamp": "2025-12-29 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0449848175048828,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2025-12-30 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.157907485961914,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.16"
+    },
+    {
+        "timestamp": "2025-12-31 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.4635162353515625,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.46"
+    },
+    {
+        "timestamp": "2026-01-01 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0478401184082031,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.05"
+    },
+    {
+        "timestamp": "2026-01-01 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0262832641601562,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.03"
+    },
+    {
+        "timestamp": "2026-01-02 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0871219635009766,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.09"
+    },
+    {
+        "timestamp": "2026-01-02 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1940937042236328,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.19"
+    },
+    {
+        "timestamp": "2026-01-03 10:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.172220230102539,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.17"
+    },
+    {
+        "timestamp": "2026-01-03 11:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.023214340209961,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2026-01-05 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0350112915039062,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2026-01-05 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.165201187133789,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.17"
+    },
+    {
+        "timestamp": "2026-01-06 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.077667236328125,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.08"
+    },
+    {
+        "timestamp": "2026-01-07 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0366477966308594,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2026-01-07 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0419960021972656,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2026-01-07 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2962570190429688,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.30"
+    },
+    {
+        "timestamp": "2026-01-07 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1018829345703125,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.10"
+    },
+    {
+        "timestamp": "2026-01-08 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2218208312988281,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.22"
+    },
+    {
+        "timestamp": "2026-01-08 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.125356674194336,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.13"
+    },
+    {
+        "timestamp": "2026-01-08 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.489511489868164,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.49"
+    },
+    {
+        "timestamp": "2026-01-10 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1458721160888672,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.15"
+    },
+    {
+        "timestamp": "2026-01-11 09:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1566543579101562,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.16"
+    },
+    {
+        "timestamp": "2026-01-12 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.110727310180664,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.11"
+    },
+    {
+        "timestamp": "2026-01-13 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0680904388427734,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.07"
+    },
+    {
+        "timestamp": "2026-01-14 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.4362964630126953,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.44"
+    },
+    {
+        "timestamp": "2026-01-15 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0971260070800781,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.10"
+    },
+    {
+        "timestamp": "2026-01-16 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0207672119140625,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2026-01-16 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1262626647949219,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.13"
+    },
+    {
+        "timestamp": "2026-01-19 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.022085189819336,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2026-01-19 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0279712677001953,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.03"
+    },
+    {
+        "timestamp": "2026-01-20 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1300010681152344,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.13"
+    },
+    {
+        "timestamp": "2026-01-20 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0570335388183594,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.06"
+    },
+    {
+        "timestamp": "2026-01-21 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2551250457763672,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.26"
+    },
+    {
+        "timestamp": "2026-01-21 23:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0728321075439453,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.07"
+    },
+    {
+        "timestamp": "2026-01-22 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2557945251464844,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.26"
+    },
+    {
+        "timestamp": "2026-01-22 21:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0237007141113281,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2026-01-23 11:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1922664642333984,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.19"
+    },
+    {
+        "timestamp": "2026-01-26 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1462230682373047,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.15"
+    },
+    {
+        "timestamp": "2026-01-27 19:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2707862854003906,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.27"
+    },
+    {
+        "timestamp": "2026-01-28 04:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.3624076843261719,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.36"
+    },
+    {
+        "timestamp": "2026-01-28 11:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.675262451171875,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.68"
+    },
+    {
+        "timestamp": "2026-01-28 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.3958930969238281,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.40"
+    },
+    {
+        "timestamp": "2026-01-30 11:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0238704681396484,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2026-01-31 10:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.7506256103515625,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.75"
+    },
+    {
+        "timestamp": "2026-02-01 11:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2933845520019531,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.29"
+    },
+    {
+        "timestamp": "2026-02-01 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0543365478515625,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.05"
+    },
+    {
+        "timestamp": "2026-02-02 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2693462371826172,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.27"
+    },
+    {
+        "timestamp": "2026-02-02 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0864601135253906,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.09"
+    },
+    {
+        "timestamp": "2026-02-03 13:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0502166748046875,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.05"
+    },
+    {
+        "timestamp": "2026-02-04 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2916927337646484,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.29"
+    },
+    {
+        "timestamp": "2026-02-05 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1571044921875,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.16"
+    },
+    {
+        "timestamp": "2026-02-06 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1913928985595703,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.19"
+    },
+    {
+        "timestamp": "2026-02-07 11:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0345611572265625,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.03"
+    },
+    {
+        "timestamp": "2026-02-07 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.3453807830810547,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.35"
+    },
+    {
+        "timestamp": "2026-02-08 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0234451293945312,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.02"
+    },
+    {
+        "timestamp": "2026-02-09 08:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.4298725128173828,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.43"
+    },
+    {
+        "timestamp": "2026-02-09 10:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0441627502441406,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.04"
+    },
+    {
+        "timestamp": "2026-02-09 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.1148796081542969,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.11"
+    },
+    {
+        "timestamp": "2026-02-11 00:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.0304203033447266,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.03"
+    },
+    {
+        "timestamp": "2026-02-11 22:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.437978744506836,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.44"
+    },
+    {
+        "timestamp": "2026-02-12 01:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.2578868865966797,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.26"
+    },
+    {
+        "timestamp": "2026-02-12 10:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.547842025756836,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.55"
+    },
+    {
+        "timestamp": "2026-02-13 12:00:00",
+        "type": "RAPID_CHANGE",
+        "severity": "MEDIUM",
+        "change": 1.119394302368164,
+        "threshold": 1.0205155611038208,
+        "message": "Rapid change detected: 1.12"
+    }
+]

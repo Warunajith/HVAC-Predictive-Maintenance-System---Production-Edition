@@ -1,0 +1,38 @@
+# FastAPI Backend Requirements
+
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Authentication
+python-jose[cryptography]==3.3.0
+bcrypt==4.0.1
+passlib[bcrypt]
+
+# Data processing
+pandas==2.2.0
+numpy==1.26.3
+
+# ML Libraries
+tensorflow>=2.15.0
+keras>=3.0.0
+
+scikit-learn==1.4.0
+optuna==3.5.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+pydantic[email]
+
+# Visualization (for backend processing)
+matplotlib==3.8.2
+seaborn==0.13.1
+scipy==1.12.0
